@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://buc4y4pqbmjui"]
+
+[ext_resource type="Texture2D" uid="uid://bctr3ucs7dilq" path="res://Assets/Sprites/computer.png" id="1_mb1hj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mb1hj"]
+size = Vector2(254, 185)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=663192654]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=907296614]
+texture = ExtResource("1_mb1hj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1096190339]
+position = Vector2(4, 0.5)
+shape = SubResource("RectangleShape2D_mb1hj")

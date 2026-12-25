@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://cxdvborsh2u6h"]
+
+[ext_resource type="PackedScene" uid="uid://bt0acojnxn40s" path="res://Assets/Scenes/walls.tscn" id="1_wiojp"]
+[ext_resource type="PackedScene" uid="uid://upvem4m8jffh" path="res://Assets/Scenes/wallstop.tscn" id="2_5b232"]
+[ext_resource type="PackedScene" uid="uid://cxhg87ymhy36d" path="res://Assets/Scenes/Desk.tscn" id="3_4hes5"]
+[ext_resource type="PackedScene" uid="uid://cjkpu1b2r0qhi" path="res://Assets/Scenes/CPU.tscn" id="4_phnvl"]
+[ext_resource type="PackedScene" uid="uid://disddmygvg37t" path="res://Assets/Scenes/Mouse.tscn" id="5_tep8a"]
+[ext_resource type="PackedScene" uid="uid://buc4y4pqbmjui" path="res://Assets/Scenes/computer.tscn" id="6_g0g8q"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_rxg2q"]
+
+[node name="Node2D" type="Node2D" unique_id=52891931]
+
+[node name="Desk" parent="." unique_id=1930398132 instance=ExtResource("3_4hes5")]
+position = Vector2(156, -501)
+scale = Vector2(1.5, 1.5)
+
+[node name="Furn" type="Node2D" parent="." unique_id=1071061221]
+z_index = -1
+y_sort_enabled = true
+scale = Vector2(20, 20)
+
+[node name="Floor1" type="Sprite2D" parent="Furn" unique_id=1235936341]
+scale = Vector2(50, 50)
+texture = SubResource("CanvasTexture_rxg2q")
+
+[node name="Wall" parent="Furn" unique_id=553835388 instance=ExtResource("1_wiojp")]
+position = Vector2(-26, -3)
+scale = Vector2(0.27999997, 1.2493933)
+
+[node name="Wall4" parent="Furn" unique_id=799546774 instance=ExtResource("1_wiojp")]
+position = Vector2(26.000002, -3.0000002)
+scale = Vector2(0.27999997, 1.2493933)
+
+[node name="Wall2" parent="Furn" unique_id=1721282741 instance=ExtResource("2_5b232")]
+position = Vector2(0, -29)
+scale = Vector2(1, 2.89)
+
+[node name="Wall3" parent="Furn" unique_id=734812313 instance=ExtResource("2_5b232")]
+position = Vector2(0, 24)
+scale = Vector2(1, 2.89)
+
+[node name="CPU" parent="." unique_id=1310109841 instance=ExtResource("4_phnvl")]
+position = Vector2(18, -665)
+scale = Vector2(0.9, 0.9)
+
+[node name="Mouse" parent="." unique_id=648158625 instance=ExtResource("5_tep8a")]
+position = Vector2(277, -564)
+scale = Vector2(0.3, 0.3)
+
+[node name="Computer" parent="." unique_id=538060913 instance=ExtResource("6_g0g8q")]
+position = Vector2(155, -648)
+scale = Vector2(0.8, 0.8)

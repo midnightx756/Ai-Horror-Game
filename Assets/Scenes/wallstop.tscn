@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://upvem4m8jffh"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_uu4ff"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_uu4ff"]
+specular_color = Color(0.4878661, 0.24481875, 0.70565915, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ax15"]
+size = Vector2(1, 1)
+
+[node name="Wall" type="Node2D" unique_id=553835388]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=646833837]
+material = SubResource("CanvasItemMaterial_uu4ff")
+rotation = 1.5707964
+scale = Vector2(8, 50)
+texture = SubResource("CanvasTexture_uu4ff")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="Sprite2D" unique_id=1694634453]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/RigidBody2D" unique_id=676821713]
+shape = SubResource("RectangleShape2D_6ax15")
+debug_color = Color(0.80780613, 0.002280435, 0.99224883, 0.41960785)
+
+[node name="top" type="Sprite2D" parent="." unique_id=1995812493]
+material = SubResource("CanvasItemMaterial_uu4ff")
+position = Vector2(0, -5)
+rotation = 1.5707964
+scale = Vector2(2, 50)
+texture = SubResource("CanvasTexture_uu4ff")

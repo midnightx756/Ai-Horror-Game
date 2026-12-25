@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cr77hg4oewcug"]
+
+[ext_resource type="Script" uid="uid://ckos7x67n3s3t" path="res://Assets/Scripts/player.gd" id="1_6cd4h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_egera"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_6cd4h"]
+
+[node name="Area2D" type="Area2D" unique_id=1303842553]
+script = ExtResource("1_6cd4h")
+speed = 100.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=150011269]
+shape = SubResource("RectangleShape2D_egera")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1107455185]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2121052913]
+scale = Vector2(30, 30)
+texture = SubResource("CanvasTexture_6cd4h")

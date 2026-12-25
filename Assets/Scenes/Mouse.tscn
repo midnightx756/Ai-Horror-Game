@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://disddmygvg37t"]
+
+[ext_resource type="Texture2D" uid="uid://dhx2585mtq5a3" path="res://Assets/Sprites/mouse.png" id="1_kw5g6"]
+
+[node name="Mouse" type="Node2D" unique_id=648158625]
+
+[node name="Mouse" type="Sprite2D" parent="." unique_id=1290707156]
+texture = ExtResource("1_kw5g6")

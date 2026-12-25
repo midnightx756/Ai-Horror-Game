@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cjkpu1b2r0qhi"]
+
+[ext_resource type="Texture2D" uid="uid://bpo8d8sxu6lax" path="res://Assets/Sprites/central_unit.png" id="1_xvfrj"]
+
+[node name="CPU" type="Node2D" unique_id=1310109841]
+
+[node name="CentralUnit" type="Sprite2D" parent="." unique_id=1070904289]
+texture = ExtResource("1_xvfrj")
